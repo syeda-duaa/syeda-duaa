@@ -2,7 +2,7 @@
 <h3 align="center">AI / Machine Learning Developer · Python · Flask · I build and ship real ML apps</h3>
 
 <p align="center">
-  🎓 Computer Science (AI) student @ Gomal University &nbsp;|&nbsp; 🌍 Pakistan<br>
+  🎓 Artificial Intelligence (AI) student @ Gomal University &nbsp;|&nbsp; 🌍 Pakistan<br>
   🔭 I love taking ideas from concept → a deployed app people can actually use<br>
   💬 Ask me about Python, Machine Learning, Flask, and building ML web apps
 </p>
